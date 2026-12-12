@@ -1,163 +1,159 @@
+
 # FixMemory – Developer Debugging Memory and Intelligence System
 
-**Debug once. Remember forever. Improve continuously.**
+> Debug once. Remember forever. Improve continuously.
 
-![React](https://img.shields.io/badge/Frontend-React-blue)
-![Node.js](https://img.shields.io/badge/Backend-Node.js-green)
-![MongoDB](https://img.shields.io/badge/Database-MongoDB-green)
-![Tests](https://img.shields.io/badge/Tests-12%2F12%20Passed-brightgreen)
-![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
-![ESLint](https://img.shields.io/badge/ESLint-Passing-brightgreen)
+![React](https://img.shields.io/badge/React-Frontend-61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-Backend-339933)
+![Express](https://img.shields.io/badge/Express-API-black)
+![MongoDB](https://img.shields.io/badge/MongoDB-Database-47A248)
+![Tests](https://img.shields.io/badge/Tests-12%20Passed-brightgreen)
+![Build](https://img.shields.io/badge/Build-Passed-brightgreen)
+![Code0](https://img.shields.io/badge/Code0-4%20Activities-orange)
 
 ## 1. Project Overview
 
-FixMemory is a full-stack MERN application that helps developers store, organize and reuse solutions to software errors.
+FixMemory is a full-stack MERN application developed to help developers store, organize and reuse solutions to software errors.
 
-Developers often spend valuable time solving errors that they have already encountered. FixMemory addresses this problem by providing a personal debugging knowledge base where developers can record errors, identify root causes, save solutions and track their debugging progress.
+Developers often face similar technical problems multiple times. Searching for the same solution repeatedly consumes time and reduces productivity.
 
-The application also uses a keyword-based similarity algorithm to recommend previously resolved errors and estimate the time saved by reusing existing solutions.
+FixMemory provides a personal debugging knowledge base where developers can record errors, identify their root causes, save solutions, track debugging attempts and find previously resolved problems.
 
-This project was developed as part of the Frigga Cloud Software Developer Internship Practical Challenge.
+The application was developed as part of the Frigga Cloud Software Developer Internship Practical Challenge.
 
 ## 2. Problem Statement
 
-During software development, developers frequently encounter errors related to databases, frontend frameworks, backend services, dependencies and configurations.
+During software development, developers frequently encounter errors related to databases, dependencies, frontend applications, backend services and configuration.
 
-After solving an error, developers may forget the exact steps they followed. When the same error occurs again, they may spend additional time searching for the solution.
+Once an error is resolved, its solution is often forgotten or stored in an unorganized manner.
 
-FixMemory provides a centralized platform to preserve debugging knowledge and reduce repetitive debugging effort.
+This creates problems such as:
+
+- Repeated debugging of similar errors.
+- Loss of previously discovered solutions.
+- Difficulty tracking failed debugging attempts.
+- Unnecessary time spent searching for solutions.
+- Limited understanding of recurring technical problems.
+
+FixMemory addresses these problems by maintaining a structured and searchable debugging memory.
 
 ## 3. Project Objectives
 
+- Build a functional full-stack MERN application.
 - Create a centralized debugging knowledge base.
-- Reduce repetitive debugging effort.
-- Recommend previously resolved errors.
+- Identify similar previously resolved errors.
 - Track successful and unsuccessful debugging attempts.
-- Monitor recurring technical problems.
-- Estimate time saved through solution reuse.
-- Help developers improve their technical knowledge.
+- Calculate estimated time saved through solution reuse.
+- Provide useful learning and debugging insights.
+- Implement input validation and error handling.
+- Use Code0 responsibly during development and testing.
 
 ## 4. Key Features
 
-### Interactive Homepage
+### Interactive Landing Page
 
-- Animated landing page.
-- Interactive visual elements.
-- Full-screen navigation menu.
-- Modern user interface.
+- Animated visual elements.
+- Interactive navigation menu.
+- Modern and responsive interface.
 - Light and dark theme support.
+- Direct navigation to application modules.
 
 ### Dashboard
 
 - Total recorded errors.
 - Resolved and unresolved errors.
-- Resolution success rate.
-- Estimated time savings.
+- Resolution rate.
+- Estimated debugging time saved.
 - Error category distribution.
 - Recent debugging records.
 
 ### Error Vault
 
 - Create new error records.
-- View existing records.
-- Edit and delete records.
-- Search by title, error message, technology and solution.
-- Filter by category and resolution status.
-- Sort by creation date and reuse count.
-- Store root causes, solutions and prevention notes.
+- View existing error records.
+- Update and delete records.
+- Store error messages and technologies.
+- Record root causes, solutions and prevention methods.
+- Search and filter records.
+- Sort records by date or recurrence.
+- Copy saved solutions.
 
 ### Smart Search
 
-- Search for previously resolved errors.
-- Calculate keyword-based similarity percentages.
-- Rank matching solutions.
-- Copy saved solutions.
-- Record solution reuse.
-- Calculate estimated debugging time savings.
+- Search previously resolved errors.
+- Compare error messages using keyword similarity.
+- Display similarity percentages.
+- Recommend relevant stored solutions.
+- Record repeated errors.
+- Calculate estimated time saved.
 
 ### Debugging Journey
 
 - Record individual debugging attempts.
-- Track successful and failed attempts.
-- Record time spent on each attempt.
-- View the debugging process through a timeline.
+- Identify successful and failed attempts.
+- Track time spent on each attempt.
+- Display debugging history as a timeline.
+- Understand how an error was investigated and resolved.
 
 ### Learning Analytics
 
-- Identify frequently occurring error categories.
-- Monitor resolution performance.
-- Track recurring errors.
+- Analyze recurring technical problems.
+- Display resolution statistics.
 - Identify frequently reused solutions.
+- Track unsuccessful debugging attempts.
 - Provide rule-based learning recommendations.
+- Display knowledge health indicators.
 
 ## 5. Technology Stack
 
-| Component | Technology |
-|---|---|
-| Frontend | React.js |
-| Frontend Build Tool | Vite |
-| Backend | Node.js |
-| Backend Framework | Express.js |
-| Database | MongoDB Atlas |
-| Database Modeling | Mongoose |
-| API Communication | Axios |
-| Styling | CSS |
-| Animations | Motion |
-| Icons | Lucide React |
-| Testing | Node.js Test Runner |
-| Code Quality | ESLint |
-| Version Control | Git and GitHub |
-| AI Development Assistant | Code0 |
-| Development Environment | Visual Studio Code |
+| Technology | Purpose |
+|------------|---------|
+| React.js | Frontend development |
+| Vite | Frontend development and build tool |
+| JavaScript | Application programming |
+| CSS | Styling and responsive design |
+| Motion | Animations and transitions |
+| Lucide React | Application icons |
+| Axios | Frontend API communication |
+| Node.js | Backend runtime |
+| Express.js | REST API development |
+| MongoDB Atlas | Cloud database |
+| Mongoose | Database modeling and operations |
+| dotenv | Environment configuration |
+| CORS | Cross-origin communication |
+| Node.js Test Runner | Unit testing |
+| ESLint | Frontend code quality |
+| Git and GitHub | Version control |
+| Code0 | AI-assisted development and review |
+| VS Code | Development environment |
 
 ## 6. System Architecture
 
-FixMemory follows a modular architecture that separates the user interface, API communication, business logic and database operations.
+FixMemory follows a client-server architecture with separate frontend, backend and database layers.
 
-```text
-                  USER
-                    |
-                    v
-            REACT FRONTEND
-                    |
-                    v
-             AXIOS SERVICE
-                    |
-              HTTP / JSON
-                    |
-                    v
-            EXPRESS REST API
-                    |
-                    v
-               API ROUTES
-                    |
-                    v
-              CONTROLLERS
-                    |
-          +---------+---------+
-          |                   |
-          v                   v
-   Similarity Utility    Mongoose Models
-                              |
-                              v
-                        MongoDB Atlas
+```mermaid
+flowchart TD
+    A[User] --> B[React Frontend]
+    B --> C[Axios API Service]
+    C --> D[Express REST API]
+    D --> E[Controllers and Business Logic]
+    E --> F[Mongoose Models]
+    F --> G[(MongoDB Atlas)]
+    E --> H[Similarity Algorithm]
+    E --> I[Analytics and Time Savings]
 ```
 
-### Frontend
+### Frontend Layer
 
-The React frontend provides the user interface and handles user interactions, forms, navigation and data visualization.
+The frontend provides the user interface and handles user interaction, forms, navigation, search results and analytics.
 
-### Backend
+### Backend Layer
 
-The Express backend processes API requests, validates input, performs database operations and calculates application statistics.
+The backend processes API requests, validates inputs, performs business logic and communicates with the database.
 
-### Database
+### Database Layer
 
-MongoDB Atlas stores error records, debugging attempts, solutions, recurrence counts and estimated time savings.
-
-### Similarity Utility
-
-A separate utility function calculates similarity scores between search queries and saved error records.
+MongoDB stores error records, debugging attempts, solutions, recurrence information and timestamps.
 
 ## 7. Project Structure
 
@@ -167,63 +163,51 @@ FixMemory/
 |-- backend/
 |   |-- config/
 |   |   |-- db.js
-|   |
 |   |-- controllers/
 |   |   |-- errorController.js
-|   |
 |   |-- models/
 |   |   |-- ErrorRecord.js
-|   |
 |   |-- routes/
 |   |   |-- errorRoutes.js
-|   |
-|   |-- utils/
-|   |   |-- similarity.js
-|   |
 |   |-- tests/
 |   |   |-- similarity.test.js
-|   |
+|   |-- utils/
+|   |   |-- similarity.js
 |   |-- .env.example
 |   |-- package.json
 |   |-- server.js
 |
 |-- frontend/
+|   |-- public/
 |   |-- src/
+|   |   |-- assets/
 |   |   |-- components/
 |   |   |   |-- AnimatedOrb.jsx
 |   |   |   |-- ErrorForm.jsx
 |   |   |   |-- FullscreenMenu.jsx
 |   |   |   |-- Sidebar.jsx
 |   |   |   |-- StatCard.jsx
-|   |   |
 |   |   |-- pages/
-|   |   |   |-- LandingPage.jsx
-|   |   |   |-- Dashboard.jsx
-|   |   |   |-- ErrorVault.jsx
-|   |   |   |-- SmartSearch.jsx
-|   |   |   |-- DebuggingJourney.jsx
 |   |   |   |-- Analytics.jsx
-|   |   |
+|   |   |   |-- Dashboard.jsx
+|   |   |   |-- DebuggingJourney.jsx
+|   |   |   |-- ErrorVault.jsx
+|   |   |   |-- LandingPage.jsx
+|   |   |   |-- SmartSearch.jsx
 |   |   |-- services/
 |   |   |   |-- api.js
-|   |   |
 |   |   |-- App.jsx
 |   |   |-- App.css
 |   |   |-- Landing.css
 |   |   |-- Workspace.css
 |   |   |-- index.css
 |   |   |-- main.jsx
-|   |
 |   |-- .env.example
 |   |-- package.json
 |
 |-- docs/
-|   |-- screenshots/
 |   |-- code0/
-|       |-- activity-1.md
-|       |-- activity-2.md
-|       |-- activity-3.md
-|       |-- activity-4.md
+|   |-- screenshots/
 |
 |-- .gitignore
 |-- README.md
@@ -231,142 +215,154 @@ FixMemory/
 
 ## 8. Database Design
 
-The application uses an ErrorRecord model to store debugging information.
+The main database model is ErrorRecord.
 
 | Field | Description |
-|---|---|
-| title | Name of the error |
+|-------|-------------|
+| title | Name of the recorded error |
 | errorMessage | Original error message |
-| technology | Technology associated with the error |
-| category | Classification of the error |
+| technology | Related programming technology |
+| category | Type of technical error |
 | rootCause | Reason behind the error |
-| solution | Steps used to resolve the error |
-| prevention | Suggestions to avoid the error |
+| solution | Solution used to resolve the error |
+| prevention | Steps to avoid similar errors |
 | status | Resolved or Unresolved |
 | attempts | List of debugging attempts |
-| timeSpent | Original debugging duration |
-| recurrenceCount | Number of recorded solution reuses |
-| timeSaved | Total estimated time saved |
-| createdAt | Record creation timestamp |
-| updatedAt | Record update timestamp |
+| timeSpent | Original debugging time in minutes |
+| recurrenceCount | Number of recorded recurrences |
+| timeSaved | Total estimated minutes saved |
+| createdAt | Record creation date |
+| updatedAt | Last modification date |
 
-Each debugging attempt contains a description, result and time spent.
+Each debugging attempt contains:
+
+- Description of the attempt.
+- Result: Failed or Successful.
+- Time spent in minutes.
 
 ## 9. Smart Search Algorithm
 
-FixMemory uses Jaccard similarity to calculate the similarity between a search query and previously recorded error messages.
+FixMemory uses Jaccard similarity to compare error messages.
 
-### Working Process
+The algorithm works through the following steps:
 
-1. Convert both input strings into lowercase.
+1. Convert the input text to lowercase.
 2. Remove punctuation and special characters.
-3. Split the strings into individual words.
+3. Split the text into individual words.
 4. Remove words containing fewer than three characters.
-5. Remove duplicate words.
-6. Identify common unique words.
+5. Convert the words into unique sets.
+6. Identify common words between both sets.
 7. Calculate the similarity percentage.
-8. Rank matching resolved records.
+8. Return relevant resolved errors in descending similarity order.
 
 ### Formula
 
-```text
-Similarity = (Common Unique Words / Total Unique Words) × 100
-```
+Similarity = (Common Unique Words / Total Unique Words) x 100
 
 ### Example
 
+Error 1:
+
 ```text
-Search Query:
 MongoDB connection failed
-
-Saved Error:
-MongoDB connection timeout
-
-Common Words:
-MongoDB, connection
-
-Total Unique Words:
-MongoDB, connection, failed, timeout
-
-Similarity = (2 / 4) × 100
-
-Similarity = 50%
 ```
 
-The application compares the query against both the saved error title and error message and uses the higher similarity score.
+Error 2:
 
-Only resolved errors are recommended because the main purpose of Smart Search is to help developers find working solutions.
+```text
+MongoDB connection timeout
+```
 
-The algorithm does not require an external AI API.
+Common words:
+
+```text
+mongodb, connection
+```
+
+Total unique words:
+
+```text
+mongodb, connection, failed, timeout
+```
+
+Similarity:
+
+```text
+(2 / 4) x 100 = 50%
+```
+
+The application compares the search query against both the error title and error message and uses the higher similarity score.
+
+Only resolved errors are recommended because they contain previously recorded solutions.
+
+This is a lightweight keyword-based algorithm and does not require a paid AI API or external language model.
 
 ## 10. Time Savings Calculation
 
-FixMemory estimates the time saved whenever a developer reuses an existing solution.
-
-### Formula
+FixMemory estimates the time saved when a developer reuses an existing solution.
 
 ```text
-Estimated Time Saved =
-Maximum(0, Original Debugging Time - Reuse Time)
+Time Saved = Maximum(0, Original Debugging Time - Reuse Time)
 ```
 
-### Example
+Example:
 
-```text
-Original Debugging Time = 30 minutes
-Solution Reuse Time = 5 minutes
+| Activity | Time |
+|----------|------|
+| Original debugging time | 30 minutes |
+| Time taken using saved solution | 5 minutes |
+| Estimated time saved | 25 minutes |
 
-Estimated Time Saved = 30 - 5
+The estimated time saved is accumulated whenever a recurrence is recorded.
 
-Estimated Time Saved = 25 minutes
-```
-
-Time savings are accumulated across multiple recorded solution reuses.
-
-These values are estimates based on the durations entered by the user.
+The values depend on the time entered by the user and are not automatically measured.
 
 ## 11. REST API Endpoints
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | /api/health | Check API health |
-| GET | /api/errors | Retrieve all error records |
-| POST | /api/errors | Create a new error record |
-| PUT | /api/errors/:id | Update an existing error record |
-| DELETE | /api/errors/:id | Delete an error record |
-| GET | /api/errors/search?q=query | Search similar resolved errors |
-| GET | /api/errors/stats | Retrieve application statistics |
-| POST | /api/errors/:id/attempts | Record a debugging attempt |
-| POST | /api/errors/:id/recurrence | Record solution reuse |
+Base URL:
+
+```text
+http://localhost:5000/api
+```
+
+| Method | Endpoint | Purpose |
+|--------|----------|---------|
+| GET | /health | Check API availability |
+| GET | /errors | Retrieve all error records |
+| POST | /errors | Create a new error record |
+| PUT | /errors/:id | Update an error record |
+| DELETE | /errors/:id | Delete an error record |
+| GET | /errors/search?q=query | Search similar resolved errors |
+| GET | /errors/stats | Retrieve dashboard statistics |
+| POST | /errors/:id/attempts | Add a debugging attempt |
+| POST | /errors/:id/recurrence | Record a repeated error |
 
 ## 12. Installation and Setup
 
 ### Prerequisites
 
-Make sure the following are available:
-
-- Node.js 24 or a compatible version
-- npm
+- Node.js and npm
 - Git
-- MongoDB Atlas account or a compatible MongoDB instance
-- Visual Studio Code or another code editor
+- MongoDB Atlas account or compatible MongoDB database
+- VS Code or another code editor
 
-### Step 1 – Download the Project
+The project was developed using Node.js 24.
 
-Clone this GitHub repository or download it as a ZIP file.
+### Step 1: Clone the Repository
 
-Open the FixMemory folder in Visual Studio Code.
+```bash
+git clone https://github.com/sunig0805/FixMemory.git
+cd FixMemory
+```
 
-### Step 2 – Backend Setup
-
-Open a terminal in the project root.
+### Step 2: Backend Setup
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder using `.env.example` as a reference.
+Create a file named `.env` inside the backend folder using `.env.example` as a reference.
 
 ```env
 PORT=5000
@@ -374,17 +370,17 @@ MONGO_URI=your_mongodb_connection_string
 FRONTEND_URL=http://localhost:5173
 ```
 
-Replace the MongoDB connection string with your own database connection string.
+Replace the MongoDB connection string with your own valid database credentials.
 
-For MongoDB Atlas, create a database user and configure network access for your development machine.
+For MongoDB Atlas, configure a database user and allow access from your current IP address.
 
-Start the backend server:
+Start the backend:
 
 ```bash
 npm run dev
 ```
 
-Expected terminal output:
+Expected output:
 
 ```text
 MongoDB connected successfully
@@ -395,26 +391,20 @@ Backend URL:
 
 http://localhost:5000
 
-API health check:
+### Step 3: Frontend Setup
 
-http://localhost:5000/api/health
-
-### Step 3 – Frontend Setup
-
-Open another terminal from the project root.
+Open another terminal.
 
 ```bash
-cd frontend
+cd FixMemory/frontend
 npm install
 ```
 
-The frontend uses the following default API URL:
+Create a `.env` file using the frontend `.env.example` as a reference.
 
 ```env
 VITE_API_URL=http://localhost:5000/api
 ```
-
-A frontend `.env` file can be created using `.env.example` if a different API URL is required.
 
 Start the frontend:
 
@@ -422,341 +412,424 @@ Start the frontend:
 npm run dev
 ```
 
-Open the application in your browser:
+Frontend URL:
 
 http://localhost:5173
 
-Keep both the backend and frontend terminals running.
+Keep both the frontend and backend servers running while using the application.
 
 ## 13. Application Screenshots
 
-### 13.1 Homepage
+### Landing Page
 
-The homepage introduces FixMemory through an animated and interactive interface.
+![Landing Page](docs/screenshots/Homepage1.png)
 
-![Homepage](docs/screenshots/Homepage1.png)
+### Landing Page Features
 
-![Homepage Features](docs/screenshots/Homepage2.png)
+![Landing Features](docs/screenshots/Homepage2.png)
 
-![Homepage Section](docs/screenshots/Homepage3.png)
+### Landing Page Additional Section
 
-### 13.2 Full-Screen Navigation
+![Landing Additional Section](docs/screenshots/Homepage3.png)
 
-The navigation menu provides access to the main application modules.
+### Interactive Navigation Menu
 
 ![Navigation Menu](docs/screenshots/menu.png)
 
-### 13.3 Dashboard
+### Dashboard
 
-The dashboard provides an overview of recorded errors, resolution performance and debugging statistics.
+![Dashboard](docs/screenshots/Dashboard%20with%20records.png)
 
-![Dashboard with Records](docs/screenshots/Dashboard%20with%20records.png)
+### Dashboard Statistics
 
-![Dashboard Overview](docs/screenshots/Dashboard2.png)
+![Dashboard Statistics](docs/screenshots/Dashboard2.png)
+
+### Dashboard Additional View
 
 ![Dashboard Additional View](docs/screenshots/Dashboard3.png)
 
-### 13.4 Error Vault
-
-The Error Vault allows developers to manage and organize their debugging knowledge.
+### Error Vault
 
 ![Error Vault](docs/screenshots/Error%20Vault.png)
 
-### 13.5 Capture Error Form
-
-The error capture form collects error information, debugging details and solutions.
+### Capture Error Form
 
 ![Capture Error Form](docs/screenshots/Capture%20Error%20form.png)
 
-### 13.6 Smart Search
+### Smart Search
 
-Smart Search recommends similar resolved errors using keyword-based similarity matching.
+![Smart Search](docs/screenshots/Smart%20Search%20results.png)
 
-![Smart Search Results](docs/screenshots/Smart%20Search%20results.png)
-
-### 13.7 Debugging Journey
-
-The Debugging Journey module displays debugging attempts and their outcomes.
+### Debugging Journey
 
 ![Debugging Journey](docs/screenshots/Debugging%20Journey.png)
 
-![Debugging Journey Details](docs/screenshots/Debugging%20Journey2.png)
+### Debugging Journey Timeline
 
-### 13.8 Learning Analytics
+![Debugging Timeline](docs/screenshots/Debugging%20Journey2.png)
 
-The analytics module provides insights into recurring errors, learning opportunities and debugging performance.
+### Learning Analytics
 
 ![Learning Analytics](docs/screenshots/Learning%20Analytics.png)
 
-## 14. Testing and Code Quality
-
-Testing was performed to verify the similarity algorithm and check frontend code quality.
+## 14. Testing and Validation
 
 ### Backend Unit Testing
 
 The Node.js built-in test runner was used to test the similarity algorithm.
 
-| Test Case | Result |
-|---|---|
-| Identical error messages | Passed |
-| Partially matching error messages | Passed |
-| Different error messages | Passed |
-| Empty input | Passed |
-| Both inputs are empty | Passed |
-| Case insensitive matching | Passed |
-| Punctuation handling | Passed |
-| Different word order | Passed |
-| Invalid input handling | Passed |
-| Repeated words do not affect similarity | Passed |
-| Similarity is symmetric | Passed |
-| Single common word | Passed |
-
-### Final Backend Test Results
-
-```text
-Tests: 12
-Passed: 12
-Failed: 0
-Cancelled: 0
-Skipped: 0
-Duration: 182.127 ms
-```
-
-### Frontend Code Quality
-
-ESLint was used to identify JavaScript and React code quality issues.
-
-Final results:
-
-```text
-Errors: 0
-Warnings: 0
-Status: Passed
-```
-
-### Production Build
-
-The React application was successfully compiled using Vite.
-
-```text
-Modules transformed: 2737
-Build time: 818 ms
-Status: Successful
-```
-
-### Final Verification Summary
-
-| Verification | Result |
-|---|---|
-| MongoDB connection | Successful |
-| Backend similarity unit tests | 12/12 Passed |
-| Frontend ESLint | Passed |
-| Frontend production build | Passed |
-
-All 12 backend unit tests, frontend ESLint checks and the production build passed after the final code improvements.
-
-These checks do not represent complete automated API integration or end-to-end test coverage.
-
-### Run Tests
-
-Backend:
+Run the tests:
 
 ```bash
 cd backend
 npm test
 ```
 
-Frontend:
+The following scenarios were tested:
+
+| Test Case | Result |
+|-----------|--------|
+| Identical error messages | Passed |
+| Partially matching messages | Passed |
+| Unrelated error messages | Passed |
+| One empty input | Passed |
+| Both inputs empty | Passed |
+| Case-insensitive comparison | Passed |
+| Punctuation handling | Passed |
+| Different word order | Passed |
+| Invalid input handling | Passed |
+| Duplicate words | Passed |
+| Symmetric comparison | Passed |
+| Single common word | Passed |
+
+### Final Backend Test Results
+
+```text
+Total Tests: 12
+Passed: 12
+Failed: 0
+Skipped: 0
+Duration: 182.127 ms
+```
+
+### Frontend Code Quality
+
+ESLint was used to identify frontend code quality issues.
 
 ```bash
 cd frontend
 npm run lint
+```
+
+Result:
+
+```text
+Errors: 0
+Warnings: 0
+```
+
+### Production Build
+
+```bash
 npm run build
 ```
 
-## 15. Code0 AI-Assisted Development
+Result:
 
-Code0 was used during the development and review process to identify potential issues, improve validation and assist with testing.
+```text
+Build: Successful
+Modules transformed: 2737
+Build duration: 818 ms
+```
 
-Instead of directly accepting every AI-generated suggestion, I reviewed the recommendations against the project requirements and existing implementation.
+### Functional Verification Checklist
+
+The following checklist can be used to verify application functionality:
+
+- Create and update error records.
+- Delete unwanted error records.
+- Search and filter stored errors.
+- Find similar resolved errors.
+- Copy previously saved solutions.
+- Record successful and failed debugging attempts.
+- Record error recurrences.
+- Calculate estimated time savings.
+- View dashboard and analytics statistics.
+- Verify data persistence after refreshing.
+- Check invalid and empty input handling.
+- Switch between light and dark themes.
+
+The automated tests currently focus on the similarity algorithm. Full automated API integration and browser end-to-end testing are future improvements.
+
+## 15. Code0-Assisted Development
+
+Code0 was used as an AI-assisted development and review tool during the implementation of FixMemory.
+
+The suggestions provided by Code0 were reviewed independently before implementation. Not every suggestion was accepted because some suggestions did not match the intended application requirements.
+
+### Code0 Activity Summary
+
+| Activity | Purpose | Outcome |
+|----------|---------|---------|
+| Activity 1 | Backend validation and error handling | Improved request validation |
+| Activity 2 | Similarity algorithm and unit testing | Improved input handling and added tests |
+| Activity 3 | Frontend validation and accessibility | Improved form validation and accessibility |
+| Activity 4 | Final integration and security review | Improved configuration and defensive checks |
 
 ### Activity 1 – Backend Validation and Error Handling
 
-Code0 helped review the backend controllers and identify potential validation issues.
+Code0 was used to review backend controllers and identify potential validation and error-handling issues.
 
-Improvements included:
+The suggestions were independently evaluated against the application requirements.
 
-- Required-field validation.
+Accepted improvements included:
+
+- Required field validation.
 - Debugging attempt validation.
-- Positive solution reuse duration validation.
-- Improved validation for resolved error records.
+- Positive recurrence time validation.
+- Improved update validation order.
 
-I rejected suggestions that conflicted with the intended recurrence tracking and time savings calculations.
+Some suggestions were rejected because they did not match the intended business logic, including limiting cumulative time savings and recommending unresolved errors.
 
-[View Activity 1 Documentation](docs/code0/activity-1.md)
+**Detailed Documentation:**
+
+[View Activity 1](docs/code0/activity-1.md)
+
+**Code0 Interaction Screenshots:**
+
+![Code0 Activity 1](docs/code0/activity-1.png)
+
+![Code0 Activity 1 Continued](docs/code0/activity-1a.png)
 
 ### Activity 2 – Similarity Algorithm and Unit Testing
 
-Code0 helped identify possible edge cases and suggest unit tests for the similarity algorithm.
+Code0 was used to review the keyword similarity algorithm and suggest unit testing scenarios.
 
-I manually verified the expected similarity percentages and corrected inaccurate AI-generated test expectations.
+The expected similarity percentages were independently calculated and verified using the Jaccard similarity formula.
 
-The final similarity algorithm passed all 12 automated unit tests.
-
-[View Activity 2 Documentation](docs/code0/activity-2.md)
-
-### Activity 3 – Frontend Validation and Accessibility
-
-Code0 reviewed frontend components and suggested improvements related to input validation and accessibility.
+Some suggested expected values were incorrect and were corrected before implementing the tests.
 
 Improvements included:
 
-- Required-field validation.
+- Handling invalid input types.
+- Handling empty strings.
+- Testing duplicate words.
+- Testing case-insensitive comparisons.
+- Testing punctuation handling.
+- Adding twelve unit tests.
+
+All twelve unit tests passed.
+
+**Detailed Documentation:**
+
+[View Activity 2](docs/code0/activity-2.md)
+
+**Code0 Interaction Screenshots:**
+
+![Code0 Activity 2](docs/code0/activity-2.png)
+
+![Code0 Activity 2 Continued](docs/code0/activity-2a.png)
+
+### Activity 3 – Frontend Validation and Accessibility
+
+Code0 was used to review frontend components and identify possible improvements in form validation and accessibility.
+
+Accepted improvements included:
+
+- Explicit validation of required fields.
 - Numeric input validation.
-- Solution validation for resolved records.
-- Accessible category selection.
+- Validation of resolved error solutions.
+- Accessibility improvements for category filter buttons.
 
-Optional fields were retained according to the application's requirements.
+Suggestions that unnecessarily made optional fields mandatory were not accepted.
 
-[View Activity 3 Documentation](docs/code0/activity-3.md)
+The frontend was checked using ESLint and the production build command.
+
+**Detailed Documentation:**
+
+[View Activity 3](docs/code0/activity-3.md)
+
+**Code0 Interaction Screenshots:**
+
+![Code0 Activity 3](docs/code0/activity-3.png)
+
+![Code0 Activity 3 Continued](docs/code0/activity-3a.png)
 
 ### Activity 4 – Final Integration and Security Review
 
-Code0 reviewed the overall frontend and backend implementation.
+Code0 was used to perform a final review of backend and frontend integration, configuration and error handling.
 
-I independently evaluated its suggestions and identified several incorrect assumptions regarding existing navigation and validation functionality.
+Accepted improvements included:
 
-Selected improvements included:
-
-- Configurable CORS origin.
+- Environment-based CORS configuration.
+- Backend environment configuration examples.
+- Defensive checks before performing selected operations.
 - Improved server error handling.
-- Backend environment configuration example.
-- Defensive checks for missing selected records.
-- Default empty arrays for record-based components.
 
-After the final improvements, the backend unit tests, frontend lint checks and production build passed successfully.
+Suggestions that incorrectly identified existing functionality as missing were not accepted.
 
-[View Activity 4 Documentation](docs/code0/activity-4.md)
+After the improvements, backend unit tests, frontend linting and the production build were executed successfully.
 
-### AI-Assisted Development Summary
+**Detailed Documentation:**
 
-| Activity | Purpose | Outcome |
-|---|---|---|
-| Activity 1 | Backend review | Improved validation |
-| Activity 2 | Algorithm testing | 12 unit tests passed |
-| Activity 3 | Frontend review | Improved validation and accessibility |
-| Activity 4 | Integration review | Improved configuration and defensive checks |
+[View Activity 4](docs/code0/activity-4.md)
 
-### Learning Outcome
+### Responsible AI Usage
 
-Using Code0 helped me understand the importance of reviewing AI-generated code suggestions rather than accepting them without verification.
+Code0 was used for assistance, review and improvement rather than blindly accepting generated suggestions.
 
-I learned how to identify incorrect assumptions, validate algorithm results, improve error handling and evaluate suggestions based on actual project requirements.
+The suggestions were evaluated using:
+
+- Application requirements.
+- Manual calculations.
+- Source code inspection.
+- Unit testing.
+- Frontend linting.
+- Production build verification.
+
+Other AI assistance was also used during development for planning, implementation guidance, troubleshooting and documentation.
 
 ## 16. Challenges Faced and Solutions
 
-### MongoDB DNS Connection Issue
+### MongoDB Atlas DNS Connection Error
 
-During backend development, the MongoDB Atlas connection initially failed with a DNS-related error.
+Problem:
 
-I investigated the connection issue and configured public DNS servers using the Node.js DNS module.
+```text
+querySrv ECONNREFUSED
+```
 
-### MongoDB Authentication Issue
+The backend was unable to establish a MongoDB Atlas connection using the configured DNS resolver.
 
-The database connection initially failed because the database credentials were rejected.
+Solution:
 
-I corrected the database user credentials and connection configuration.
+The DNS configuration was updated using the Node.js DNS module. The database connection was retried after updating the configuration.
 
-### Frontend CSS Import Issue
+### MongoDB Authentication Error
 
-Vite failed to resolve a stylesheet import during frontend development.
+Problem:
 
-I corrected the stylesheet location and verified the import path.
+```text
+bad auth : authentication failed
+```
 
-### React Hook Validation Issue
+Solution:
 
-ESLint identified synchronous state updates inside a React effect.
+The database user credentials and connection string were corrected. The MongoDB connection was successfully established afterward.
 
-I separated the initial asynchronous data-loading process from the manual refresh function.
+### Frontend CSS Import Error
 
-After the correction, ESLint completed successfully without errors or warnings.
+Problem:
 
-### AI-Generated Review Inaccuracies
+The Vite application could not resolve the Landing.css import.
 
-Some Code0 suggestions contained incorrect assumptions about existing application functionality.
+Solution:
 
-I compared these suggestions with the current implementation and accepted only relevant improvements.
+The stylesheet was placed in the correct source directory and the relative import path was verified.
+
+### React ESLint Issue
+
+Problem:
+
+ESLint reported an issue related to updating React state inside an effect.
+
+Solution:
+
+The initial data-loading logic was updated to use asynchronous API requests and appropriate cleanup handling.
+
+The final ESLint check passed without errors or warnings.
+
+### AI Suggestion Verification
+
+Problem:
+
+Some AI-generated recommendations did not match the intended application logic or contained incorrect expected similarity scores.
+
+Solution:
+
+The recommendations were independently reviewed, manually calculated where required and verified through testing.
 
 ## 17. Security and Error Handling
 
-The application includes basic security and validation practices:
+The following practices were implemented:
 
 - Database credentials are stored in environment variables.
-- Sensitive environment files are excluded from Git tracking.
+- Actual environment files are excluded from GitHub.
+- Example environment files are provided for configuration.
+- CORS is configured using the frontend URL.
 - Required fields are validated.
-- Invalid debugging durations are rejected.
-- Unknown API endpoints return appropriate error responses.
-- Internal server error details are not returned to clients.
-- CORS origin is configurable.
-- Defensive checks help prevent unexpected frontend runtime errors.
+- Invalid numeric values are rejected.
+- Invalid database identifiers are handled.
+- Missing records return appropriate error responses.
+- Unexpected server errors return controlled responses.
+- Resolved records require a solution.
+- User inputs are validated before important operations.
 
-The application is intended for single-user development use and does not currently provide authentication or production-grade access control.
+The current version is designed as a single-user development application and does not include authentication or user authorization.
 
-## 18. Current Limitations
+## 18. Limitations
 
+- Smart Search uses keyword similarity rather than semantic AI search.
+- Search results depend on previously stored error records.
+- Time savings depend on user-entered values.
+- Learning recommendations are rule-based.
 - User authentication is not implemented.
-- Multi-user workspaces are not supported.
-- Similarity matching is keyword-based rather than semantic.
-- Time savings depend on user-entered debugging durations.
-- Large-scale database performance has not been evaluated.
-- Concurrent record updates require further testing.
-- Complete automated API integration and end-to-end testing are not implemented.
+- Automated testing currently focuses on the similarity algorithm.
+- The application is configured for local execution.
+- Production deployment and multi-user access controls are not included.
 
 ## 19. Future Enhancements
 
 - User authentication and authorization.
-- Personal and team workspaces.
-- Semantic search using AI embeddings.
-- Automatic error capture through IDE integration.
+- Individual developer accounts.
+- Team-based debugging knowledge sharing.
+- Semantic search using text embeddings.
+- GitHub issue integration.
+- Automatic error log capture.
+- VS Code extension integration.
 - Export debugging reports.
 - Advanced learning recommendations.
 - Automated API integration testing.
+- Browser end-to-end testing.
 - Cloud deployment.
-- Collaborative debugging knowledge sharing.
 
 ## 20. Skills Demonstrated
 
 - Full-stack MERN development.
-- React component-based architecture.
-- REST API development.
-- MongoDB database integration.
+- REST API design and implementation.
+- MongoDB database modeling.
+- React component-based development.
+- Responsive user interface design.
 - JavaScript programming.
-- Input validation and error handling.
 - Algorithm implementation.
-- Automated unit testing.
-- Responsive frontend development.
+- Input validation and error handling.
+- Software debugging and troubleshooting.
+- Unit testing.
 - Git and GitHub version control.
 - Technical documentation.
-- AI-assisted software development.
-- Independent problem-solving and verification.
+- Responsible AI-assisted development.
 
-## 21. Developer
+## 21. Developer Information
 
-**Sunidhi Gudapati**
+**Developer:** Sunidhi Gudapati
 
-B.Tech – Fourth Year
+**Academic Level:** B.Tech Fourth-Year Student
 
-**Project:** FixMemory – Developer Debugging Memory and Intelligence System
+**Project:** Frigga Cloud Software Developer Internship Practical Challenge
 
-**Developed for:** Frigga Cloud Software Developer Internship Practical Challenge
+**GitHub Repository:**
+
+https://github.com/sunig0805/FixMemory
 
 ## 22. Conclusion
 
-FixMemory provides a practical approach to preserving debugging knowledge and reducing repetitive development effort.
+FixMemory provides a practical approach to storing and reusing debugging knowledge.
 
-By combining error management, similarity matching, debugging timelines and learning analytics, the application helps developers organize their technical experiences and reuse previously discovered solutions.
+The application combines error management, keyword-based similarity search, debugging history and learning analytics in a single platform.
 
-The project demonstrates full-stack development, database integration, algorithm implementation, software testing and responsible AI-assisted development.
+Through this project, I gained practical experience in full-stack MERN development, database integration, API development, frontend design, testing, troubleshooting and responsible AI-assisted development.
+
+FixMemory aims to help developers reduce repeated debugging effort and improve their understanding of recurring technical problems.
 
 ---
 
